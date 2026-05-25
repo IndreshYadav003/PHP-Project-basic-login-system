@@ -1,0 +1,20 @@
+/* ✅ FIX: Scoped link color to navbar only — global red on all <a> tags is too aggressive */
+.navbar a {
+  color: white !important;
+}
+
+.margin-bottom {
+  margin-bottom: 34px;
+}
+
+/* ✅ ADDED: Form page spacing */
+.container.mt-5 {
+  padding-top: 20px;
+}
+body {
+  background-image: url('./public/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
